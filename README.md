@@ -58,3 +58,7 @@ links them in its head.
 Corrections are welcome: open an issue with the report and a source.
 
 Made by Kat Titterton, San Francisco, as part of a harm-reduction project for Black Rock City and Bay Area dance floors.
+
+## History
+
+Commit messages were reworded on 2026-12-06 to describe the changes only; the files at every commit are unchanged.
